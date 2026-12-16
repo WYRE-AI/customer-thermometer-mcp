@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Security
 
 - Bump vite to 7.3.8 (via vitest ^3.2.4) to fix CVE-2026-140097 / GHSA-p4f5-76q4-ffq7 in the dev server (WYREAI-2194).
+- Bump fast-xml-parser to ^5.12.1 to fix GHSA-7cfw-w2rf-f3jc (quadratic-time validator scan) and GHSA-474x-hrwr-fgx4 (stop-node rescans). The parser now sets `htmlEntities: true` so numeric character references such as `&#39;` keep decoding as they did in v4.
 
 ### Changed
 
