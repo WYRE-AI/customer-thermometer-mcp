@@ -32,7 +32,7 @@ export class CustomerThermometerApiError extends Error {
   }
 }
 
-const xmlParser = new XMLParser({ ignoreAttributes: false, attributeNamePrefix: '@_' });
+const xmlParser = new XMLParser({ ignoreAttributes: false, attributeNamePrefix: '@_', htmlEntities: true });
 
 /**
  * Parses an XML response body into a plain object. Customer Thermometer's
